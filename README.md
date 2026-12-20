@@ -288,6 +288,7 @@ ___
 |    Youtube Playlist    |   تقدر تنزل منه قائمة تشغيل كاملة من اليوتيوب    | [Website](https://youtubeplaylist.cc/)|
 | Podcast Adobe        |      يزيل الضوضاء من الصوت (تنقية الصوت) | [Website](https://podcast.adobe.com/enhance)|
 |     Hackathonat    | موقع يجمع الهاكثونات في مكان واحد     | [Website](https://hackathonat.com/) |
+| Caffeine Half-Life Calculator | حاسبة مجانية بدون تسجيل لحساب عمر النصف للكافيين وتحديد آخر وقت مناسب لشرب القهوة أو الشاي قبل النوم أثناء المذاكرة | [Website](https://www.prefecturestea.com/caffeine-half-life-calculator) |
 
 [العودة إلى الفهرس⤴️](#-%D9%83%D9%86%D8%B2-%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%AD%D8%A7%D8%B3%D8%A8)
 
